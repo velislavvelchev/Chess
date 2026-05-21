@@ -1,0 +1,1 @@
+![[ChessStructure.jpg]]
